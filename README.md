@@ -1,3 +1,7 @@
+<div align="center">
+  <img src="assets/animated-banner.svg" width="100%" alt="Anna University ECE Official Portal" />
+</div>
+
 # ECE Department Official Website — Design & Architecture
 
 [![Anna University](https://img.shields.io/badge/Anna_University-Department_of_ECE-2563EB?style=for-the-badge)](https://www.annauniv.edu)
