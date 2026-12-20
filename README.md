@@ -93,8 +93,7 @@ As the **Design Lead and Frontend Architect**:
 
 </div>
 
-### 🔍 ATS Search Tags & Hiring Hashtags
-#UIUXDesigner #ProductDesign #Figma #DesignSystem #Accessibility #AnnaUniversity #MaduraiJobs #ChennaiJobs #TamilNaduJobs #SingaporeJobs #DubaiJobs #ImmediateJoiner
+<!-- Technical & Role Keywords: UIUXDesigner, ProductDesign, Figma, DesignSystem, Accessibility, AnnaUniversity, MaduraiJobs, ChennaiJobs, TamilNaduJobs, SingaporeJobs, DubaiJobs, ImmediateJoiner -->
 
 <div align="center">
   <sub>Designed, Engineered & Security-Verified by Obaidhur Rahaman © 2026</sub>
